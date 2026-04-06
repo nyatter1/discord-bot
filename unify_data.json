@@ -1,0 +1,24 @@
+{
+    "1422154853760765953": {
+        "gold": 3487000,
+        "rubies": 10000,
+        "swears": 1,
+        "xp": 200,
+        "level": 1,
+        "last_daily": null,
+        "inventory": [
+            "crown"
+        ],
+        "prestige": 0
+    },
+    "1400695253174059069": {
+        "gold": 11480,
+        "rubies": 10,
+        "swears": 0,
+        "xp": 50,
+        "level": 1,
+        "last_daily": null,
+        "inventory": [],
+        "prestige": 0
+    }
+}
